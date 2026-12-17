@@ -1,0 +1,4 @@
+file,object,longest_cm,weight_g,material,cluster,mesh,quality,3dgs,quality,notes
+16_mug,Mug,10,170,glass,3,TRUE,high quality,TRUE,high quality,
+37_glove,Glove,22,15,textile,,TRUE,high quality,TRUE,high quality,
+84_toy_strawberry,Toy strawberry,10,60,cotton,,TRUE,high quality,TRUE,high quality,
